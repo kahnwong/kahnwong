@@ -1,6 +1,8 @@
 ## On my Blog
 
 <!-- blog starts -->
+[In-place postgres upgrade with CloudNativePG](https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/) - 2026-12-08
+
 [On-site networking setup with 5G network](https://karnwong.me/posts/2026/11/on-site-networking-setup-with-5g-network/) - 2026-11-24
 
 [Book Highlights - Maybe You Should Talk to Someone by Lori Gottlieb](https://karnwong.me/posts/2026/11/book-highlights---maybe-you-should-talk-to-someone-by-lori-gottlieb/) - 2026-11-23
@@ -10,8 +12,6 @@
 [Multi-site fleet management with warpgate, tailscale and iroh](https://karnwong.me/posts/2026/11/multi-site-fleet-management-with-warpgate-tailscale-and-iroh/) - 2026-11-11
 
 [Crunching numbers on GPU vs CPU](https://karnwong.me/posts/2026/11/crunching-numbers-on-gpu-vs-cpu/) - 2026-11-06
-
-[Use YubiKey instead of fingerprint auth on Linux](https://karnwong.me/posts/2026/10/use-yubikey-instead-of-fingerprint-auth-on-linux/) - 2026-10-22
 <!-- blog ends -->
 
 More on [karnwong.me](https://www.karnwong.me/posts/)
