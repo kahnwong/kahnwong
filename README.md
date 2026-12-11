@@ -1,6 +1,8 @@
 ## On my Blog
 
 <!-- blog starts -->
+[Apparently you can use SIG's agent-sandbox for ephemeral VMs](https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/) - 2026-12-11
+
 [In-place postgres upgrade with CloudNativePG](https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/) - 2026-12-08
 
 [On-site networking setup with 5G network](https://karnwong.me/posts/2026/11/on-site-networking-setup-with-5g-network/) - 2026-11-24
@@ -10,8 +12,6 @@
 [Recent AppArmor issue on Linux kernel 7.0.0-43](https://karnwong.me/posts/2026/11/recent-apparmor-issue-on-linux-kernel-7.0.0-43/) - 2026-11-17
 
 [Multi-site fleet management with warpgate, tailscale and iroh](https://karnwong.me/posts/2026/11/multi-site-fleet-management-with-warpgate-tailscale-and-iroh/) - 2026-11-11
-
-[Crunching numbers on GPU vs CPU](https://karnwong.me/posts/2026/11/crunching-numbers-on-gpu-vs-cpu/) - 2026-11-06
 <!-- blog ends -->
 
 More on [karnwong.me](https://www.karnwong.me/posts/)
