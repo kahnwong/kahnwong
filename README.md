@@ -1,6 +1,8 @@
 ## On my Blog
 
 <!-- blog starts -->
+[Linux Distro does matter for software development](https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/) - 2026-12-16
+
 [Apparently you can use SIG's agent-sandbox for ephemeral VMs](https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/) - 2026-12-11
 
 [In-place postgres upgrade with CloudNativePG](https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/) - 2026-12-08
@@ -10,8 +12,6 @@
 [Book Highlights - Maybe You Should Talk to Someone by Lori Gottlieb](https://karnwong.me/posts/2026/11/book-highlights---maybe-you-should-talk-to-someone-by-lori-gottlieb/) - 2026-11-23
 
 [Recent AppArmor issue on Linux kernel 7.0.0-43](https://karnwong.me/posts/2026/11/recent-apparmor-issue-on-linux-kernel-7.0.0-43/) - 2026-11-17
-
-[Multi-site fleet management with warpgate, tailscale and iroh](https://karnwong.me/posts/2026/11/multi-site-fleet-management-with-warpgate-tailscale-and-iroh/) - 2026-11-11
 <!-- blog ends -->
 
 More on [karnwong.me](https://www.karnwong.me/posts/)
